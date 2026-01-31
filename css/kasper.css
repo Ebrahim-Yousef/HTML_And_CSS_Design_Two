@@ -704,34 +704,6 @@ header nav .form i {
   display: block;
 }
 /* End Quote */
-/* Start Quote */
-.quote {
-  padding-top: var(--section-padding);
-  padding-bottom: var(--section-padding);
-  background-image: url("../images/quote.jpg");
-  background-size: cover;
-  position: relative;
-  text-align: center;
-  color: white;
-}
-.quote::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgb(0 0 0 / 75%);
-}
-.quote .container {
-  position: relative;
-}
-.quote q {
-  font-size: 30px;
-  margin-bottom: 20px;
-  display: block;
-}
-/* End Quote */
 /* Start Pricing */
 .pricing {
   padding-top: var(--section-padding);
@@ -966,7 +938,6 @@ header nav .form i {
   }
 }
 /* End Contact */
-/* ========== = = = = = = =============== = = = = = = ========== */
 /* Start Footer */
 .footer {
   padding-top: calc(var(--section-padding) / 2);
@@ -1011,4 +982,3 @@ header nav .form i {
   color: var(--main-color);
 }
 /* End Footer */
-/* ========== = = = = = = =============== = = = = = = ========== */
