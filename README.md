@@ -1,7 +1,10 @@
-# Kasper Template Two
+# Kasper Template – Tailwind Version
 
-This is a training project built with HTML & CSS.
+- Original design from Elzero Academy – Practical HTML & CSS Course
+- This project is a refactored version of the original Kasper Template Two, where the styling has been converted from traditional CSS to Tailwind CSS.
 
-Source: Elzero Academy (Practical HTML & CSS).
+# Start With cli
 
-# Live Demo (https://ebrahim-yousef.github.io/HTML_And_CSS_Design_Two/)
+- npm run watch
+
+### Live Demo (https://ebrahim-yousef.github.io/HTML_And_CSS_Design_Two/)

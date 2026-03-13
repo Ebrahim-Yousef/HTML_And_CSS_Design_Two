@@ -1,53 +1,82 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-U-Compatible" content="IE-edge" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kasper | Template Two</title>
-    <link rel="stylesheet" href="css/normalize.css" />
-    <link rel="stylesheet" href="css/all.min.css" />
-    <link rel="stylesheet" href="css/kasper.css" />
+    <link rel="stylesheet" href="./assets/css/all.min.css" />
+    <link rel="stylesheet" href="./dist/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@200;300;400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
   </head>
-  <body>
+  <body class="font-sans">
     <!-- Start Header -->
-    <header>
-      <div class="container">
+    <header class="absolute left-0 w-full z-[2]">
+      <div
+        class="section-container flex justify-between items-center relative min-h-[96px] after:absolute after:h-[1px] after:bg-gray-400 after:bottom-0 after:w-[calc(100%-30px)] after:left-[15px]"
+      >
         <a href="#" class="logo">
-          <img decoding="async" src="images/logo.png" alt="Logo" />
+          <img
+            decoding="async"
+            src="assets/images/logo.png"
+            alt="Logo"
+            class="h-10"
+          />
         </a>
-        <nav>
-          <i class="fas fa-bars toggle-menu"></i>
-          <ul>
-            <li><a class="active" href="#">Home</a></li>
-            <li><a href="services">Services</a></li>
-            <li><a href="portfolio">Portfolio</a></li>
-            <li><a href="about">About</a></li>
-            <li><a href="pricing">Pricing</a></li>
-            <li><a href="contact">Contact</a></li>
+        <nav class="flex flex-1 items-center justify-end">
+          <i class="fas fa-bars text-white text-[22px] md:hidden peer"></i>
+          <ul
+            class="hidden md:flex peer-hover:flex peer-hover:flex-col peer-hover:absolute peer-hover:top-full peer-hover:left-0 peer-hover:w-full peer-hover:bg-black/50"
+          >
+            <li>
+              <a class="nav-link nav-active-link" href="#Home">Home</a>
+            </li>
+            <li>
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li>
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+            <li>
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li>
+              <a class="nav-link" href="#pricing">Pricing</a>
+            </li>
+            <li>
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
           </ul>
-          <div class="form">
-            <i class="fas fa-search"></i>
+          <div
+            class="form w-10 h-[30px] relative ml-[30px] border-l border-l-white"
+          >
+            <i
+              class="fas fa-search text-white absolute text-xl top-1/2 -translate-y-1/2 right-0"
+            ></i>
           </div>
         </nav>
       </div>
     </header>
     <!-- End Header -->
     <!-- Start Landing -->
-    <div class="landing">
-      <div class="overlay"></div>
-      <div class="text">
-        <div class="content">
-          <h2>
+    <div
+      class="landing min-h-screen bg-gray-900 bg-cover relative bg-[url('../assets/images/landing.jpg')]"
+    >
+      <div class="overlay bg-black/60"></div>
+      <div
+        class="text absolute left-0 top-1/2 -translate-y-1/2 p-[50px] bg-transparentColor text-white flex justify-end w-full md:w-1/2"
+      >
+        <div class="landing-content w-full md:max-w-[500px]">
+          <h2 class="text-[32px] leading-snug font-normal mb-5">
             Hello World!<br />
             We Are Kasper We Make Art.
           </h2>
-          <p>
+          <p class="text-sm leading-loose">
             Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
             Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
             Curabitur aliquet quam. Accumsan id imperdiet et, porttitor at sem.
@@ -55,31 +84,31 @@
           </p>
         </div>
       </div>
-      <i class="fas fa-angle-left change-background fa-2x"></i>
-      <i class="fas fa-angle-right change-background fa-2x"></i>
-      <ul class="bullets">
-        <li></li>
-        <li class="active"></li>
-        <li></li>
+      <i class="fas fa-angle-left fa-2x change-background left-[30px]"></i>
+      <i class="fas fa-angle-right fa-2x change-background right-[30px]"></i>
+      <ul class="flex absolute left-1/2 bottom-[30px] -translate-x-1/2">
+        <li class="land-bullet"></li>
+        <li class="active land-bullet land-active-bullet"></li>
+        <li class="land-bullet"></li>
       </ul>
     </div>
     <!-- End Landing -->
     <!-- Start Services -->
-    <div class="services" id="services">
-      <div class="container">
+    <div class="services py-sectionPadding" id="services">
+      <div class="section-container">
         <div class="main-heading">
-          <h2>Services</h2>
-          <p>
+          <h2 class="main-title">Services</h2>
+          <p class="main-description">
             Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
             Mauris blandit aliquet elit, eget tincidunt.
           </p>
         </div>
-        <div class="services-container">
+        <div class="services-container grid gap-x-10 gap-y-7 lg:grid-cols-2">
           <div class="srv-box">
-            <i class="fas fa-desktop fa-3x"></i>
+            <i class="fas fa-desktop fa-3x srv-icon"></i>
             <div class="text">
-              <h3>Vorem amet intuitive</h3>
-              <p>
+              <h3 class="srv-title">Vorem amet intuitive</h3>
+              <p class="srv-text">
                 Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
                 Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
                 Curabitur aliquet quam.
@@ -87,10 +116,10 @@
             </div>
           </div>
           <div class="srv-box">
-            <i class="fas fa-cog fa-3x"></i>
+            <i class="fas fa-cog fa-3x srv-icon"></i>
             <div class="text">
-              <h3>Vorem amet intuitive</h3>
-              <p>
+              <h3 class="srv-title">Vorem amet intuitive</h3>
+              <p class="srv-text">
                 Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
                 Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
                 Curabitur aliquet quam.
@@ -98,10 +127,10 @@
             </div>
           </div>
           <div class="srv-box">
-            <i class="fas fa-pencil-ruler fa-3x"></i>
+            <i class="fas fa-pencil-ruler fa-3x srv-icon"></i>
             <div class="text">
-              <h3>Vorem amet intuitive</h3>
-              <p>
+              <h3 class="srv-title">Vorem amet intuitive</h3>
+              <p class="srv-text">
                 Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
                 Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
                 Curabitur aliquet quam.
@@ -109,10 +138,10 @@
             </div>
           </div>
           <div class="srv-box">
-            <i class="fas fa-camera fa-3x"></i>
+            <i class="fas fa-camera fa-3x srv-icon"></i>
             <div class="text">
-              <h3>Vorem amet intuitive</h3>
-              <p>
+              <h3 class="srv-title">Vorem amet intuitive</h3>
+              <p class="srv-text">
                 Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
                 Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
                 Curabitur aliquet quam.
@@ -124,211 +153,305 @@
     </div>
     <!-- End Services -->
     <!-- Start Design -->
-    <div class="design">
-      <div class="image">
-        <img decoding="async" src="images/mobile.png" alt="Mobile" />
+    <div
+      class="design py-sectionPadding h-[600px] relative bg-[url(../assets/images/design-features.jpg)] bg-cover flex items-center overflow-hidden overlay-dark-60"
+    >
+      <div class="image hidden md:flex justify-center flex-1 text-center z-10">
+        <img
+          class="relative -bottom-[150px]"
+          decoding="async"
+          src="assets/images/mobile.png"
+          alt="Mobile"
+        />
       </div>
-      <div class="text">
-        <h2>Our Design Comes With...</h2>
-        <ul>
-          <li>Responsive Design</li>
-          <li>Modern And Clean Design</li>
-          <li>Clean Code</li>
-          <li>Browser Friendly</li>
+      <div
+        class="text relative z-10 flex-1 text-white p-12 bg-transparentColor"
+      >
+        <h2 class="font-normal uppercase mb-10">Our Design Comes With...</h2>
+        <ul class="space-y-[15px]">
+          <li class="list-design">
+            <i class="fas fa-desktop icon-design"></i> Responsive Design
+          </li>
+          <li class="list-design">
+            <i class="fas fa-desktop icon-design"></i> Modern And Clean Design
+          </li>
+          <li class="list-design">
+            <i class="fas fa-desktop icon-design"></i> Clean Code
+          </li>
+          <li class="list-design">
+            <i class="fas fa-desktop icon-design"></i> Browser Friendly
+          </li>
         </ul>
       </div>
     </div>
     <!-- End Design -->
     <!-- Start Portfolio -->
-    <div class="portfolio" id="portfolio">
-      <div class="container">
+    <div class="portfolio py-sectionPadding" id="portfolio">
+      <div class="section-container">
         <div class="main-heading">
-          <h2>Portfolio</h2>
-          <p>
+          <h2 class="main-title">Portfolio</h2>
+          <p class="main-description">
             Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
             Mauris blandit aliquet elit, eget tincidunt.
           </p>
         </div>
-        <ul class="shuffle">
-          <li class="active">All</li>
-          <li>App</li>
-          <li>Photo</li>
-          <li>Web</li>
-          <li>Print</li>
+        <ul class="shuffle flex justify-center">
+          <li class="active shuffle-item shuffle-active-item">All</li>
+          <li class="shuffle-item">App</li>
+          <li class="shuffle-item">Photo</li>
+          <li class="shuffle-item">Web</li>
+          <li class="shuffle-item">Print</li>
         </ul>
       </div>
-      <div class="imgs-container">
-        <div class="box">
-          <img decoding="async" src="images/shuffle-01.jpg" alt="Shuffle-1" />
-          <div class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+      <div class="imgs-container flex flex-wrap mt-[60px]">
+        <div class="folio-box group">
+          <img
+            decoding="async"
+            src="assets/images/shuffle-01.jpg"
+            class="folio-img"
+            alt="Shuffle-1"
+          />
+          <div class="folio-caption">
+            <h4 class="folio-title">Awesome Image</h4>
+            <p class="folio-desc">Photography</p>
           </div>
         </div>
-        <div class="box">
-          <img decoding="async" src="images/shuffle-02.jpg" alt="Shuffle-2" />
-          <div class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+        <div class="folio-box group">
+          <img
+            decoding="async"
+            src="assets/images/shuffle-02.jpg"
+            class="folio-img folio-img-hover"
+            alt="Shuffle-2"
+          />
+          <div class="folio-caption folio-caption-hover">
+            <h4 class="folio-title">Awesome Image</h4>
+            <p class="folio-desc">Photography</p>
           </div>
         </div>
-        <div class="box">
-          <img decoding="async" src="images/shuffle-03.jpg" alt="Shuffle-3" />
-          <div class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+        <div class="folio-box group">
+          <img
+            decoding="async"
+            src="assets/images/shuffle-03.jpg"
+            class="folio-img folio-img-hover"
+            alt="Shuffle-3"
+          />
+          <div class="folio-caption folio-caption-hover">
+            <h4 class="folio-title">Awesome Image</h4>
+            <p class="folio-desc">Photography</p>
           </div>
         </div>
-        <div class="box">
-          <img decoding="async" src="images/shuffle-04.jpg" alt="Shuffle-4" />
-          <div class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+        <div class="folio-box group">
+          <img
+            decoding="async"
+            src="assets/images/shuffle-04.jpg"
+            class="folio-img folio-img-hover"
+            alt="Shuffle-4"
+          />
+          <div class="folio-caption folio-caption-hover">
+            <h4 class="folio-title">Awesome Image</h4>
+            <p class="folio-desc">Photography</p>
           </div>
         </div>
-        <div class="box">
-          <img decoding="async" src="images/shuffle-05.jpg" alt="Shuffle-5" />
-          <div class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+        <div class="folio-box group">
+          <img
+            decoding="async"
+            src="assets/images/shuffle-05.jpg"
+            class="folio-img folio-img-hover"
+            alt="Shuffle-5"
+          />
+          <div class="folio-caption folio-caption-hover">
+            <h4 class="folio-title">Awesome Image</h4>
+            <p class="folio-desc">Photography</p>
           </div>
         </div>
-        <div class="box">
-          <img decoding="async" src="images/shuffle-06.jpg" alt="Shuffle-6" />
-          <div class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+        <div class="folio-box group">
+          <img
+            decoding="async"
+            src="assets/images/shuffle-06.jpg"
+            class="folio-img folio-img-hover"
+            alt="Shuffle-6"
+          />
+          <div class="folio-caption folio-caption-hover">
+            <h4 class="folio-title">Awesome Image</h4>
+            <p class="folio-desc">Photography</p>
           </div>
         </div>
-        <div class="box">
-          <img decoding="async" src="images/shuffle-07.jpg" alt="Shuffle-7" />
-          <div class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+        <div class="folio-box group">
+          <img
+            decoding="async"
+            src="assets/images/shuffle-07.jpg"
+            class="folio-img folio-img-hover"
+            alt="Shuffle-7"
+          />
+          <div class="folio-caption folio-caption-hover">
+            <h4 class="folio-title">Awesome Image</h4>
+            <p class="folio-desc">Photography</p>
           </div>
         </div>
-        <div class="box">
-          <img decoding="async" src="images/shuffle-08.jpg" alt="Shuffle-8" />
-          <div class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+        <div class="folio-box group">
+          <img
+            decoding="async"
+            src="assets/images/shuffle-08.jpg"
+            class="folio-img folio-img-hover"
+            alt="Shuffle-8"
+          />
+          <div class="folio-caption folio-caption-hover">
+            <h4 class="folio-title">Awesome Image</h4>
+            <p class="folio-desc">Photography</p>
           </div>
         </div>
       </div>
-      <a href="#" class="more">More</a>
+      <a href="#" class="more btn btn-primary">More</a>
     </div>
     <!-- End Portfolio -->
     <!-- Start Video -->
-    <div class="video">
-      <video autoplay muted loop>
-        <source src="images/awesome-video.mp4" type="video/mp4" />
+    <div class="video relative overlay-dark-40">
+      <video class="w-full" autoplay muted loop>
+        <source src="assets/images/awesome-video.mp4" type="video/mp4" />
       </video>
-      <div class="text">
-        <h2>Super Awesome Video Here</h2>
-        <p>Its All You Need</p>
-        <button>See More</button>
+      <div
+        class="text w-full absolute top-1/2 -translate-y-1/2 p-12 bg-transparentColor text-white text-center"
+      >
+        <h2 class="mb-8 uppercase font-normal text-xl">
+          Super Awesome Video Here
+        </h2>
+        <p class="mb-8">Its All You Need</p>
+        <button class="btn-black">See More</button>
       </div>
     </div>
     <!-- End Video -->
     <!-- Start About -->
-    <div class="about" id="about">
-      <div class="container">
+    <div class="about pt-sectionPadding overflow-hidden" id="about">
+      <div class="section-container text-center">
         <div class="main-heading">
-          <h2>About Us</h2>
-          <p>
+          <h2 class="main-title">About Us</h2>
+          <p class="main-description">
             Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
             Mauris blandit aliquet elit, eget tincidunt.
           </p>
         </div>
-        <img decoding="async" src="images/about.png" alt="About-Img" />
+        <img
+          class="relative -bottom-[60px] -mt-[60px] md:-bottom-[120px] md:-mt-[120px] max-w-full left-1/2 -translate-x-1/2"
+          decoding="async"
+          src="assets/images/about.png"
+          alt="About-Img"
+        />
       </div>
     </div>
     <!-- End About -->
     <!-- Start Stats -->
-    <div class="stats">
-      <div class="container">
-        <div class="box">
-          <i class="fas fa-mug-hot"></i>
-          <div class="number">1.236</div>
-          <p>Coffee Drinks</p>
+    <div
+      class="stats py-sectionPadding text-center bg-[url('../assets/images/stats.png')] bg-cover relative overlay-dark-70"
+    >
+      <div class="section-container relative flex flex-wrap">
+        <div class="stats-box">
+          <i class="fas fa-mug-hot stats-icon"></i>
+          <div class="stats-number">1.236</div>
+          <p class="stats-desc">Coffee Drinks</p>
         </div>
-        <div class="box">
-          <i class="far fa-folder"></i>
-          <div class="number">256</div>
-          <p>Completed Projects</p>
+        <div class="stats-box">
+          <i class="far fa-folder stats-icon"></i>
+          <div class="stats-number">256</div>
+          <p class="stats-desc">Completed Projects</p>
         </div>
-        <div class="box">
-          <i class="far fa-envelope"></i>
-          <div class="number">1,743</div>
-          <p>Mail Sent</p>
+        <div class="stats-box">
+          <i class="far fa-envelope stats-icon"></i>
+          <div class="stats-number">1,743</div>
+          <p class="stats-desc">Mail Sent</p>
         </div>
-        <div class="box">
-          <i class="fas fa-trophy"></i>
-          <div class="number">17</div>
-          <p>Awards Received</p>
+        <div class="stats-box">
+          <i class="fas fa-trophy stats-icon"></i>
+          <div class="stats-number">17</div>
+          <p class="stats-desc">Awards Received</p>
         </div>
       </div>
     </div>
     <!-- End Stats -->
     <!-- Start Skills -->
-    <div class="our-skills">
-      <div class="container">
-        <div class="testimonials">
-          <h3>Testimonials</h3>
-          <p>
+    <div class="our-skills py-sectionPadding">
+      <div class="section-container flex flex-wrap justify-between">
+        <div class="testimonials lg:basis-[45%]">
+          <h3 class="skill-title">Testimonials</h3>
+          <p class="skill-desc">
             Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
             Mauris blandit aliquet elit, eget tincidunt.
           </p>
-          <div class="content">
-            <img decoding="async" src="images/skills-01.jpg" alt="Skill-1" />
-            <div class="text">
+          <div class="ts-content">
+            <img
+              class="ts-img"
+              decoding="async"
+              src="assets/images/skills-01.jpg"
+              alt="Skill-1"
+            />
+            <div class="ts-text">
               Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
               Mauris blandit aliquet elit, eget tincidunt.
-              <p>John Doe, CEO</p>
+              <p class="ts-desc">John Doe, CEO</p>
             </div>
           </div>
-          <div class="content">
-            <img decoding="async" src="images/skills-02.jpg" alt="Skill-2" />
-            <div class="text">
+          <div class="ts-content">
+            <img
+              class="ts-img"
+              decoding="async"
+              src="assets/images/skills-02.jpg"
+              alt="skill-2"
+            />
+            <div class="ts-text">
               Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
               Mauris blandit aliquet elit, eget tincidunt.
-              <p>John Doe, CEO</p>
+              <p class="ts-desc">John Doe, CEO</p>
             </div>
           </div>
-          <ul class="bullets">
-            <li></li>
-            <li class="active"></li>
-            <li></li>
+          <ul class="bullets flex justify-center my-[50px]">
+            <li class="ts-bullet"></li>
+            <li class="ts-bullet-active ts-bullet"></li>
+            <li class="ts-bullet"></li>
           </ul>
         </div>
-        <div class="skills">
-          <h3>Skills</h3>
-          <p>
+        <div class="skills lg:basis-[45%]">
+          <h3 class="skill-title">Skills</h3>
+          <p class="skill-desc">
             Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
             Mauris blandit aliquet elit, eget tincidunt.
           </p>
           <div class="prog-holder">
-            <h4>Adobe</h4>
+            <h4 class="prog-title">Adobe</h4>
             <div class="prog">
-              <span style="width: 90%" data-progress="90%"></span>
+              <span
+                class="prog-span"
+                style="width: 90%"
+                data-progress="90%"
+              ></span>
             </div>
           </div>
           <div class="prog-holder">
-            <h4>Html &amp; Css</h4>
+            <h4 class="prog-title">Html &amp; Css</h4>
             <div class="prog">
-              <span style="width: 85%" data-progress="85%"></span>
+              <span
+                class="prog-span"
+                style="width: 85%"
+                data-progress="85%"
+              ></span>
             </div>
           </div>
           <div class="prog-holder">
-            <h4>JavaScript</h4>
+            <h4 class="prog-title">JavaScript</h4>
             <div class="prog">
-              <span style="width: 80%" data-progress="80%"></span>
+              <span
+                class="prog-span"
+                style="width: 80%"
+                data-progress="80%"
+              ></span>
             </div>
           </div>
           <div class="prog-holder">
-            <h4>Php</h4>
+            <h4 class="prog-title">Php</h4>
             <div class="prog">
-              <span style="width: 90%" data-progress="90%"></span>
+              <span
+                class="prog-span"
+                style="width: 90%"
+                data-progress="90%"
+              ></span>
             </div>
           </div>
         </div>
@@ -336,9 +459,11 @@
     </div>
     <!-- End Skills -->
     <!-- Start Quote -->
-    <div class="quote">
-      <div class="container">
-        <q
+    <div
+      class="quote py-sectionPadding bg-[url('../assets/images/quote.jpg')] bg-cover relative text-center text-white overlay-dark-75"
+    >
+      <div class="section-container relative">
+        <q class="text-[34px] m-5 block"
           >accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet
           elit, eget tincidunt.
         </q>
@@ -347,91 +472,113 @@
     </div>
     <!-- End Quote -->
     <!-- Start Pricing -->
-    <div class="pricing" id="pricing">
-      <div class="container">
+    <div class="pricing py-sectionPadding" id="pricing">
+      <div class="section-container">
         <div class="main-heading">
-          <h2>Pricing</h2>
-          <p>
+          <h2 class="main-title">Pricing</h2>
+          <p class="main-description">
             Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
             Mauris blandit aliquet elit, eget tincidunt.
           </p>
         </div>
-        <div class="plans">
-          <div class="plan">
-            <div class="head">
-              <h3>Basic</h3>
-              <span>19</span>
+        <div
+          class="plans grid grid-cols-[repeat(auto-fill,minmax(250px,1fr))] gap-8"
+        >
+          <div class="plan-card">
+            <div class="plan-head">
+              <h3 class="plan-title">Basic</h3>
+              <span class="plan-price">19</span>
             </div>
-            <ul>
-              <li>Feature No 1</li>
-              <li>Extra Feature</li>
-              <li>Extra Feature No 2</li>
-              <li>Feature</li>
+            <ul class="plan-list">
+              <li class="plan-list-item">Feature No 1</li>
+              <li class="plan-list-item">Extra Feature</li>
+              <li class="plan-list-item">Extra Feature No 2</li>
+              <li class="plan-list-item after:content-none">Feature</li>
             </ul>
             <div class="foot">
-              <a href="#">Buy Now</a>
+              <a class="btn btn-secondary" href="#">Buy Now</a>
             </div>
           </div>
-          <div class="plan">
-            <div class="head">
-              <h3>Premium</h3>
-              <span>29</span>
+          <div class="plan-card">
+            <div class="plan-head">
+              <h3 class="plan-title">Premium</h3>
+              <span class="plan-price">29</span>
             </div>
-            <ul>
-              <li>Feature No 1</li>
-              <li>Extra Feature</li>
-              <li>Extra Feature No 2</li>
-              <li>Feature</li>
+            <ul class="plan-list">
+              <li class="plan-list-item">Feature No 1</li>
+              <li class="plan-list-item">Extra Feature</li>
+              <li class="plan-list-item">Extra Feature No 2</li>
+              <li class="plan-list-item after:content-none">Feature</li>
             </ul>
             <div class="foot">
-              <a href="#">Buy Now</a>
+              <a class="btn btn-secondary" href="#">Buy Now</a>
             </div>
           </div>
-          <div class="plan">
-            <div class="head">
-              <h3>Pro</h3>
-              <span>39</span>
+          <div class="plan-card">
+            <div class="plan-head">
+              <h3 class="plan-title">Pro</h3>
+              <span class="plan-price">39</span>
             </div>
-            <ul>
-              <li>Feature No 1</li>
-              <li>Extra Feature</li>
-              <li>Extra Feature No 2</li>
-              <li>Feature</li>
+            <ul class="plan-list">
+              <li class="plan-list-item">Feature No 1</li>
+              <li class="plan-list-item">Extra Feature</li>
+              <li class="plan-list-item">Extra Feature No 2</li>
+              <li class="plan-list-item after:content-none">Feature</li>
             </ul>
             <div class="foot">
-              <a href="#">Buy Now</a>
+              <a class="btn btn-secondary" href="#">Buy Now</a>
             </div>
           </div>
-          <div class="plan">
-            <div class="head">
-              <h3>Platinum</h3>
-              <span>49</span>
+          <div class="plan-card">
+            <div class="plan-head">
+              <h3 class="plan-title">Platinum</h3>
+              <span class="plan-price">49</span>
             </div>
-            <ul>
-              <li>Feature No 1</li>
-              <li>Extra Feature</li>
-              <li>Extra Feature No 2</li>
-              <li>Feature</li>
+            <ul class="plan-list">
+              <li class="plan-list-item">Feature No 1</li>
+              <li class="plan-list-item">Extra Feature</li>
+              <li class="plan-list-item">Extra Feature No 2</li>
+              <li class="plan-list-item after:content-none">Feature</li>
             </ul>
             <div class="foot">
-              <a href="#">Buy Now</a>
+              <a class="btn btn-secondary" href="#">Buy Now</a>
             </div>
           </div>
         </div>
-        <p class="contact-text">Contact us if you have special request</p>
-        <a href="#" class="contact-link">Contact Us</a>
+        <p class="contact-text text-center mt-12 mb-5 mx-auto text-xl">
+          Contact us if you have special request
+        </p>
+        <a href="#" class="contact-link btn btn-primary">Contact Us</a>
       </div>
     </div>
     <!-- End Pricing -->
     <!-- Start Subscribe -->
-    <div class="subscribe">
-      <div class="container">
-        <form action="">
-          <i class="far fa-envelope fa-lg"></i>
-          <input type="email" name="mail" placeholder="Your Email" />
-          <input type="submit" value="Subscribe" />
+    <div
+      class="subscribe py-sectionPadding bg-[url('../assets/images/subscribe.jpg')] bg-cover relative text-white overlay-dark-50"
+    >
+      <div
+        class="section-container relative flex items-center flex-col lg:flex-row"
+      >
+        <form
+          action=""
+          class="flex relative w-[500px] max-w-full placeholder:text-white"
+        >
+          <i
+            class="far fa-envelope fa-lg absolute top-1/2 -translate-y-1/2 left-[25px]"
+          ></i>
+          <input
+            class="border border-white border-r-0 bg-transparent py-5 pr-5 pl-[60px] caret-mainColor w-[calc(100%-130px)] focus:outline-none placeholder:text-white"
+            type="email"
+            name="mail"
+            placeholder="Your Email"
+          />
+          <input
+            class="btn w-[130px] bg-mainColor hover:bg-mainColor/80 py-[10px] px-5 border border-white border-l-0 focus:outline-none placeholder:text-white"
+            type="submit"
+            value="Subscribe"
+          />
         </form>
-        <p>
+        <p class="leading-loose lg:ml-12 mt-7 lg:mt-0">
           Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
           Mauris blan dit aliquet elit, eget tincidunt.
         </p>
@@ -439,17 +586,17 @@
     </div>
     <!-- End Subscribe -->
     <!-- Start Contact -->
-    <div class="contact" id="contact">
-      <div class="container">
+    <div class="contact py-sectionPadding" id="contact">
+      <div class="section-container">
         <div class="main-heading">
-          <h2>Contact Us</h2>
-          <p>
+          <h2 class="main-title">Contact Us</h2>
+          <p class="main-description">
             Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
             Mauris blandit aliquet elit, eget tincidunt.
           </p>
         </div>
-        <div class="content">
-          <form action="">
+        <div class="content flex justify-between flex-col md:flex-row">
+          <form action="" class="basis-[70%] md:-order-1">
             <input
               class="main-input"
               type="text"
@@ -463,18 +610,18 @@
               placeholder="Your Email"
             />
             <textarea
-              class="main-input"
+              class="main-input h-[200px] resize-none"
               name="message"
               placeholder="Your Message"
             ></textarea>
-            <input type="submit" value="Send Message" />
+            <input class="btn btn-contact" type="submit" value="Send Message" />
           </form>
-          <div class="info">
-            <h4>Get In Touch</h4>
-            <span class="phone">+00 123.456.789</span>
-            <span class="phone">+00 123.456.789</span>
-            <h4>Where We Are</h4>
-            <address>
+          <div class="info basis-1/4 -order-1 text-center md:text-left">
+            <h4 class="contact-info-title">Get In Touch</h4>
+            <span class="contact-phone">+00 123.456.789</span>
+            <span class="contact-phone">+00 123.456.789</span>
+            <h4 class="contact-info-title mt-7 md:mt-[90px]">Where We Are</h4>
+            <address class="text-secondaryColor leading-loose mb-10 md:mb-0">
               Awesome Address 17<br />New York, NYC<br />123-4567-890<br />USA
             </address>
           </div>
@@ -483,18 +630,30 @@
     </div>
     <!-- End Contact -->
     <!-- Start Footer -->
-    <div class="footer">
-      <div class="container">
-        <img decoding="async" src="images/logo.png" alt="Logo" />
-        <p>We Are Social</p>
+    <div
+      class="footer py-12 bg-[url('../assets/images/subscribe.jpg')] bg-cover relative text-white text-center overlay-dark-70"
+    >
+      <div class="section-container relative">
+        <img
+          class="mb-7 mx-auto"
+          decoding="async"
+          src="assets/images/logo.png"
+          alt="Logo"
+        />
+        <p
+          class="uppercase p-5 border-b border-b-white text-2xl w-fit my-5 mx-auto"
+        >
+          We Are Social
+        </p>
         <div class="social-icons">
-          <i class="fab fa-facebook-f"></i>
-          <i class="fab fa-twitter"></i>
-          <i class="fas fa-home"></i>
-          <i class="fab fa-linkedin"></i>
+          <i class="fab fa-facebook-f social-icon"></i>
+          <i class="fab fa-twitter social-icon"></i>
+          <i class="fas fa-home social-icon"></i>
+          <i class="fab fa-linkedin social-icon"></i>
         </div>
-        <p class="copyright">
-          &copy; 2021 <span>Kasper</span> All Right Reserved
+        <p class="copyright mt-[60px]">
+          &copy; 2021 <span class="font-bold text-mainColor">Kasper</span> All
+          Right Reserved
         </p>
       </div>
     </div>

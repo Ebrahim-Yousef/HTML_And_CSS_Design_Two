@@ -1,0 +1,244 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Start Components */
+  .section-container {
+    @apply container px-4 mx-auto;
+  }
+  /* Overlay */
+  .overlay {
+    @apply absolute inset-0 w-full h-full;
+  }
+  .overlay-dark-40::before {
+    @apply content-[''] absolute inset-0 w-full h-full bg-black/40;
+  }
+  .overlay-dark-50::before {
+    @apply content-[''] absolute inset-0 w-full h-full bg-black/50;
+  }
+  .overlay-dark-60::before {
+    @apply content-[''] absolute inset-0 w-full h-full bg-black/60;
+  }
+  .overlay-dark-70::before {
+    @apply content-[''] absolute inset-0 w-full h-full bg-black/70;
+  }
+  .overlay-dark-75::before {
+    @apply content-[''] absolute inset-0 w-full h-full bg-black/75;
+  }
+  /* Main Sections Heading */
+  .main-heading {
+    @apply text-center;
+  }
+  .main-title {
+    @apply relative text-[40px] font-normal mb-20 uppercase;
+  }
+  .main-title::before {
+    @apply absolute bg-b333Color w-[120px] h-[2px] left-1/2 -translate-x-1/2 -bottom-8;
+  }
+  .main-title::after {
+    @apply absolute bg-white w-[14px] h-[14px] left-1/2 -translate-x-1/2 -bottom-[38px] rounded-full border-2 border-b333Color;
+  }
+  .main-description {
+    @apply w-[550px] max-w-full mx-auto mb-[100px] leading-loose text-secondaryColor;
+  }
+  /* Buttons */
+  .btn {
+    @apply block w-fit text-white hover:bg-mainColor/80 no-underline uppercase cursor-pointer transition duration-mainTransition;
+  }
+  .btn-primary {
+    @apply bg-mainColor mx-auto my-8 py-3 px-5;
+  }
+  .btn-secondary {
+    @apply border border-mainColor text-mainColor mx-auto my-8 px-5 py-5;
+    @apply hover:text-white;
+  }
+  .btn-black {
+    @apply bg-black text-white py-2 px-5 transition duration-mainTransition;
+    @apply hover:text-black hover:bg-white;
+  }
+  .btn-contact {
+    @apply bg-mainColor border-none flex ml-auto p-5;
+  }
+  /* End Components */
+  /* Start Header */
+  .nav-link {
+    @apply block p-4 md:py-10 md:px-[10px] relative text-white no-underline text-sm transition-colors duration-mainTransition z-[2];
+  }
+  .nav-link:hover {
+    @apply text-mainColor border-b border-mainColor;
+  }
+  .nav-active-link {
+    @apply text-mainColor border-b border-mainColor;
+  }
+  /* End Header */
+  /* Start Landing */
+  .change-background {
+    @apply absolute top-1/2 -translate-y-1/2 text-gray-300 hidden md:block;
+  }
+  .land-bullet {
+    @apply w-5 h-5 border border-white rounded-full mr-[10px];
+  }
+  .land-active-bullet {
+    @apply bg-mainColor border border-mainColor;
+  }
+  /* End Landing */
+  /* Start Services */
+  .services {
+    @apply py-sectionPadding;
+  }
+  .srv-box {
+    @apply flex flex-col items-center text-center mb-8 md:flex-row md:items-start md:text-left;
+  }
+  .srv-icon {
+    @apply p-3 md:p-0 mb-4 md:mr-10;
+  }
+  .srv-title {
+    @apply mb-[30px] text-mainColor font-semibold text-xl;
+  }
+  .srv-text {
+    @apply leading-loose text-secondaryColor;
+  }
+  /* End Services */
+  /* Start Design */
+
+  .list-design {
+    @apply flex items-center relative;
+  }
+  .icon-design {
+    @apply mr-5 relative top-1;
+  }
+  /* End Design */
+  /* Start Portfolio */
+  .shuffle-item {
+    @apply p-3;
+  }
+  .shuffle-active-item {
+    @apply text-white bg-mainColor;
+  }
+  .folio-box {
+    @apply overflow-hidden relative md:basis-1/2 lg:basis-1/4;
+  }
+  .folio-img {
+    @apply max-w-full transition-all duration-mainTransition;
+    @apply group-hover:rotate-3 group-hover:scale-110;
+  }
+  .folio-caption {
+    @apply absolute left-0 -bottom-full p-4 bg-white w-full transition-all duration-mainTransition;
+    @apply group-hover:bottom-0;
+  }
+  .folio-title {
+    @apply font-normal mb-1;
+  }
+  .folio-desc {
+    @apply text-mainColor;
+  }
+  /* End Portfolio */
+  /* Start Stats */
+  .stats-box {
+    @apply text-white p-[50px] bg-transparentColor basis-full md:basis-1/2 lg:basis-1/4;
+  }
+  .stats-icon {
+    @apply flex justify-center items-center bg-black w-10 h-10 rounded-full mx-auto mb-[30px];
+  }
+  .stats-number {
+    @apply text-5xl font-bold mb-5;
+  }
+  .stats-desc {
+    @apply text-sm;
+  }
+  /* End Stats */
+  /* Start Skills */
+  .skill-title {
+    @apply mb-10 font-normal text-center uppercase text-xl;
+  }
+  .skill-desc {
+    @apply text-gray-500 leading-loose text-center mb-[60px];
+  }
+  .ts-content {
+    @apply flex items-center mb-[30px] flex-col md:flex-row text-center md:text-left;
+  }
+  .ts-img {
+    @apply w-24 rounded-full mx-auto mb-5 md:mb-0 md:mr-[50px];
+  }
+  .ts-text {
+    @apply leading-relaxed border-b border-gray-300;
+  }
+  .ts-desc {
+    @apply text-neutral-500 text-right text-sm mb-[10px];
+  }
+  .ts-bullet {
+    @apply w-[14px] h-[14px] rounded-full mr-[10px] border border-gray-400;
+  }
+  .ts-bullet-active {
+    @apply bg-mainColor border-mainColor;
+  }
+  .prog-holder {
+    @apply mb-10;
+  }
+  .prog-title {
+    @apply mb-[17px] font-normal uppercase;
+  }
+  .prog {
+    @apply bg-gray-100 h-[30px];
+  }
+  .prog-span {
+    @apply block relative h-full bg-mainColor;
+  }
+  .prog-span::before {
+    content: attr(data-progress);
+    @apply absolute bg-black text-white -top-11 -right-[18px] py-1 w-10 text-center rounded;
+  }
+  .prog-span::after {
+    @apply content-[''] absolute border-[8px] border-t-black border-r-transparent border-l-transparent border-b-0 -right-2 -top-3;
+  }
+
+  /* End Skills */
+  /* Start Pricing */
+  .plan-card {
+    @apply text-center bg-gray-50;
+  }
+  .plan-head {
+    @apply py-10 px-5 border-t border-t-mainColor border-b border-b-mainColor;
+  }
+  .plan-title {
+    @apply font-normal uppercase mb-5;
+  }
+  .plan-price {
+    @apply text-6xl font-bold;
+  }
+  .plan-price::before {
+    content: "$";
+    @apply relative text-[26px] -top-10 mr-4 font-normal;
+  }
+  .plan-price::after {
+    content: "/Mo";
+    @apply relative text-xl -right-4;
+  }
+  .plan-list {
+    @apply border-b border-b-mainColor;
+  }
+  .plan-list-item {
+    @apply p-5 relative;
+  }
+  .plan-list-item::after {
+    @apply content-[''] absolute w-[140px] h-[1px] bg-mainColor bottom-0 left-1/2 -translate-x-1/2;
+  }
+  /* End Pricing */
+  /* Start Contact */
+  .main-input {
+    @apply p-5 block border border-gray-300 mb-8 w-full focus:outline-none;
+  }
+  .contact-info-title {
+    @apply uppercase mb-7 font-medium text-lg;
+  }
+  .contact-phone {
+    @apply block text-secondaryColor mb-2;
+  }
+  /* End Contact */
+  /* Start Footer */
+  .social-icon {
+    @apply py-[10px] px-[15px] cursor-pointer;
+  }
+  /* End Footer */
+}
